@@ -1,5 +1,10 @@
 # DFPlayer Mini 音訊播放
 
+展示頁：https://tsengmo.github.io/dfplayer-mini-audio/ ｜ 下載：https://github.com/tsengmo/dfplayer-mini-audio/releases/latest
+
+> 驗證狀態：模擬展示，未實機驗證。
+
+
 DFPlayer Mini 播放測試（ESP32 Serial2，RX2=16、TX2=17）。
 
 ## 使用方式
